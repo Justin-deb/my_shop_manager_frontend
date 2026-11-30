@@ -5,6 +5,10 @@
   --foreground: #171717;
 }
 
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+}
+
 /* 
 @theme inline {
   --color-background: var(--background);
