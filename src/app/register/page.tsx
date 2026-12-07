@@ -40,11 +40,18 @@ const page = () => {
           <div className="flex flex-col gap-5">
             <Field>
             <FieldLabel className="text-xl">Last name</FieldLabel>
-            <Input
-              placeholder="Lastname + second lastname"
-              type="text"
-              className="h-12"
-            />
+            <div className="flex gap-3">
+                <Input
+                placeholder="First"
+                type="text"
+                className="h-12"
+                />
+                <Input
+                placeholder="Second"
+                type="text"
+                className="h-12"
+                />
+            </div>
           </Field>
           <Field>
             <FieldLabel className="text-xl">Email</FieldLabel>
@@ -74,7 +81,7 @@ const page = () => {
           </Field>
           <div>
             <Field>
-              <Button className="h-15 text-xl">Login</Button>
+              <Button className="h-15 text-xl">Register</Button>
             </Field>
             <div className="flex flex-row mt-2">
               <FieldLegend className="self-baseline text-lg">
