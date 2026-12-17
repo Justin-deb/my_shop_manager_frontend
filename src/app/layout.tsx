@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from 'next/font/google';
 import "./globals.css";
-import Navbar from "@/components/layout/Navbar";
+import Navbar from "@/components/layout/landing/Navbar";
 import Footer from "@/components/layout/Footer";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -21,9 +21,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={plusJakartaSans.variable}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar />
         {children}
-        <Footer/>
       </body>
     </html>
   );

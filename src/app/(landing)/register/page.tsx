@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Field,
   FieldDescription,
@@ -80,10 +80,15 @@ const page = () => {
             />
           </Field>
           <div>
-            <Field>
-              <Button className="h-15 text-xl">Register</Button>
+            <Field className="mt-10">
+              <Link
+                href="/home"
+                className={buttonVariants({ className: "h-15 text-xl" })}
+              >
+                Register
+              </Link>
             </Field>
-            <div className="flex flex-row mt-2">
+            <div className="flex flex-row ">
               <FieldLegend className="self-baseline text-lg">
                 Have an account?
               </FieldLegend>
