@@ -23,7 +23,7 @@ const Sidebar = () => {
     ];
     const [activeItem,setActiveItem] = useState("/home");
   return (
-    <nav className='w-72 bg-gray-800'>
+    <nav className='w-56 bg-gray-800 shrink-0'>
         {items.map((item) =>{
             const Icon = item.icon;
             const isActive = activeItem === item.link;
