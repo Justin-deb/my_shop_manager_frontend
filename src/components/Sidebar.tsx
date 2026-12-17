@@ -30,6 +30,7 @@ const Sidebar = () => {
 
             return(
                 <Link 
+                    key={item.name}
                     href={item.link}
                     onClick={() =>{
                         setActiveItem(item.link);}}
