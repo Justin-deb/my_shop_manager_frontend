@@ -3,7 +3,7 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <div className="bg-[#EBF1FF] h-20 flex items-center justify-between px-20">
+    <div className="bg-[#EBF1FF] h-20 flex items-center justify-between px-20 border-b-2">
       <Link href={"/home"} className="text-3xl hover:text-[#3F465C]">
         My Shop Manager
       </Link>

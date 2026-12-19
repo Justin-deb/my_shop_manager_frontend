@@ -9,7 +9,9 @@ const layout = ({ children }: LayoutProps<"/">) => {
         <Navbar/>
         <div className='flex min-h-[calc(100dvh-5rem)]'>
           <Sidebar/>
-          {children}
+          <div className='px-15 py-10 flex-1 min-w-0'>
+            {children}
+          </div>
         </div>
     </>
   )

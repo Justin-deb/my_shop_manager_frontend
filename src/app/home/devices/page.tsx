@@ -2,7 +2,7 @@ import React from 'react'
 
 const page = () => {
   return (
-    <div className='px-15 py-10 flex-1 min-w-0'>
+    <>
       <h2 className='text-6xl font-medium'>My Devices</h2>
       <div className='flex flex-col gap-10 mt-10'>
         <div className=''>
@@ -19,7 +19,7 @@ const page = () => {
           </div>
         </div>
       </div>
-    </div>
+    </>
   )
 }
 
